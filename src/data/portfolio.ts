@@ -72,12 +72,13 @@ export const projects = [
     },
     {
         slug: "swahili-conversational-ai",
-        title: "Swahili Conversational AI Bot",
+        title: "Swahili Slang Conversational Bot",
         description: "Local LLaMA & Distil models focused on language accessibility and performance.",
         status: "Completed",
         tech: ["PyTorch", "Hugging Face", "FastAPI", "Ollama3"],
         sourceUrl: "https://github.com/Nils-23/SWAHILI_BOT",
-        image: "/images/projects/swahili-ai.png", // Optional screenshot placeholder
+        image: "/images/projects/Swahili-bot.png", // Optional screenshot placeholder
+        imageFit: "contain",
         details: {
             problem: "Most LLMs lack high-quality support for African languages like Swahili, limiting accessibility.",
             approach: "Fine-tuned quantized LLaMA and Distil models on high-quality Swahili datasets. Optimized for offline/low-resource deployment to ensure cost-effectiveness.",
