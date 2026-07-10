@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
             userAgent: '*',
             allow: '/',
         },
-        sitemap: 'https://akonkwalwambwanils.me/sitemap.xml',
+        sitemap: 'https://akonkwalwambwanils.me',
     }
 }
