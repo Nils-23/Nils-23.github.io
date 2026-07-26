@@ -4,6 +4,7 @@ import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { ThemeProvider } from "@/components/theme-provider";
+import { LanguageProvider } from "@/context/language-context";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -55,14 +56,16 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          {/* Subtle background texture for depth in both modes */}
-          <div className="fixed inset-0 -z-10 h-full w-full bg-background transition-colors duration-300 pointer-events-none" />
+          <LanguageProvider>
+            {/* Subtle background texture for depth in both modes */}
+            <div className="fixed inset-0 -z-10 h-full w-full bg-background transition-colors duration-300 pointer-events-none" />
 
-          <Navbar />
-          <main className="min-h-screen pt-16 relative">
-            {children}
-          </main>
-          <Footer />
+            <Navbar />
+            <main className="min-h-screen pt-16 relative">
+              {children}
+            </main>
+            <Footer />
+          </LanguageProvider>
         </ThemeProvider>
       </body>
     </html>

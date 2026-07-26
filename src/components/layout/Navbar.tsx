@@ -4,19 +4,16 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { LanguageToggle } from "@/components/language-toggle";
+import { useLanguage } from "@/context/language-context";
 import { Menu, X } from "lucide-react";
-
-const links = [
-    { href: "#hero", label: "Home" },
-    { href: "#work", label: "Work" },
-    { href: "#about", label: "About" },
-    { href: "#skills", label: "Skills" },
-    { href: "#contact", label: "Contact" },
-];
 
 export function Navbar() {
     const [activeSection, setActiveSection] = useState("hero");
     const [isOpen, setIsOpen] = useState(false);
+    const { t } = useLanguage();
+
+    const links = t.nav;
 
     useEffect(() => {
         const sections = ["hero", "work", "about", "skills", "contact"];
@@ -61,13 +58,10 @@ export function Navbar() {
     return (
         <header className="fixed top-0 z-50 w-full border-b border-border/80 bg-background/60 backdrop-blur-xl transition-colors duration-300">
             <div className="container mx-auto flex h-16 items-center justify-between px-6">
-                <a 
-                    href="#hero" 
-                    onClick={(e) => handleClick(e, "#hero")}
-                    className="text-lg font-mono font-bold tracking-tight text-foreground"
-                >
-                    NILS.DEV
-                </a>
+                {/* Left side: Language Toggle */}
+                <div className="flex items-center">
+                    <LanguageToggle />
+                </div>
 
                 {/* Desktop Nav */}
                 <nav className="hidden gap-6 md:flex items-center">
@@ -97,7 +91,7 @@ export function Navbar() {
                     <ThemeToggle className="ml-2" />
                 </nav>
 
-                {/* Mobile Menu & Theme Toggle Actions */}
+                {/* Mobile Menu & Theme Actions */}
                 <div className="flex items-center gap-2 md:hidden">
                     <ThemeToggle />
                     <button

@@ -1,9 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { about } from "@/data/portfolio";
+import { useLanguage } from "@/context/language-context";
 
 export function About() {
+    const { t } = useLanguage();
+
     return (
         <section
             id="about"
@@ -12,7 +14,7 @@ export function About() {
             <div className="max-w-5xl grid gap-8 md:grid-cols-[200px_1fr]">
                 <div>
                     <h2 className="text-sm font-mono text-muted-foreground uppercase tracking-widest sticky top-24">
-                        About
+                        {t.about.title}
                     </h2>
                 </div>
                 <div className="grid gap-8 lg:gap-16 lg:grid-cols-[1fr_300px] items-start">
@@ -25,12 +27,12 @@ export function About() {
                             transition={{ duration: 0.5 }}
                             className="text-2xl sm:text-3xl font-light text-foreground leading-relaxed text-balance"
                         >
-                            {about.intro}
+                            {t.about.intro}
                         </motion.p>
 
                         {/* Substantive paragraphs / philosophy */}
                         <div className="space-y-6 text-base sm:text-lg text-muted-foreground leading-relaxed font-normal">
-                            {about.philosophy.map((paragraph, index) => (
+                            {t.about.philosophy.map((paragraph, index) => (
                                 <motion.p
                                     key={index}
                                     initial={{ opacity: 0, y: 15 }}
@@ -48,12 +50,12 @@ export function About() {
                             initial={{ opacity: 0, y: 15 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true, margin: "-100px" }}
-                            transition={{ duration: 0.5, delay: about.philosophy.length * 0.1 }}
+                            transition={{ duration: 0.5, delay: t.about.philosophy.length * 0.1 }}
                             className="rounded-lg border border-dashed border-border p-6 bg-card/30"
                         >
-                            <h3 className="text-sm font-medium text-foreground mb-2">Looking Ahead</h3>
+                            <h3 className="text-sm font-medium text-foreground mb-2">{t.about.lookingAheadTitle}</h3>
                             <p className="text-sm text-muted-foreground">
-                                One project and one coffee at a time, I am committed to creating solutions and making the world an easier and better place to live.
+                                {t.about.lookingAheadText}
                             </p>
                         </motion.div>
                     </div>

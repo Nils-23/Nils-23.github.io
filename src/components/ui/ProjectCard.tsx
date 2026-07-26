@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Github } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { useLanguage } from "@/context/language-context";
 
 interface Project {
     slug: string;
@@ -30,6 +31,14 @@ interface ProjectCardProps {
 
 export function ProjectCard({ project, index }: ProjectCardProps) {
     const [imgError, setImgError] = useState(false);
+    const { t } = useLanguage();
+
+    const getStatusLabel = (status: string) => {
+        if (status === "Live") return t.work.status.live;
+        if (status === "In Progress") return t.work.status.inProgress;
+        if (status === "Completed") return t.work.status.completed;
+        return status;
+    };
 
     return (
         <motion.div
@@ -54,7 +63,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                         {project.status === "Live" && (
                             <span className="mr-1.5 h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
                         )}
-                        {project.status}
+                        {getStatusLabel(project.status)}
                     </span>
                 </div>
 
@@ -105,7 +114,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                         rel="noopener noreferrer"
                         className="inline-flex items-center text-xs font-mono font-medium text-foreground hover:text-foreground/85 transition-colors"
                     >
-                        Live Demo
+                        {t.work.card.liveDemo}
                         <ArrowUpRight className="ml-1 h-3.5 w-3.5" />
                     </a>
                 )}
@@ -117,7 +126,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                     className="inline-flex items-center text-xs font-mono font-medium text-muted-foreground hover:text-foreground transition-colors"
                 >
                     <Github className="mr-1 h-3.5 w-3.5" />
-                    Source Code
+                    {t.work.card.sourceCode}
                 </a>
             </div>
         </motion.div>
