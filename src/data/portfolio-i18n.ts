@@ -7,6 +7,7 @@ export const translations = {
       { href: "#work", label: "Work" },
       { href: "#about", label: "About" },
       { href: "#skills", label: "Skills" },
+      { href: "#certifications", label: "Certifications" },
       { href: "#contact", label: "Contact" },
     ],
     hero: {
@@ -117,6 +118,50 @@ export const translations = {
         databases_cloud: "Databases & Cloud",
       },
     },
+    certifications: {
+      title: "Certifications",
+      description: "Credentials backing the engineering work above.",
+      certificateLabel: "View certificate",
+      coursesLabel: "courses",
+      projectsLabel: "projects",
+      hoursLabel: "hours",
+      coveredLabel: "Covered",
+      items: [
+        {
+          slug: "datacamp-associate-ai-engineer-for-developers",
+          name: "Associate AI Engineer for Developers",
+          issuer: "DataCamp",
+          type: "Career Track",
+          date: "August 2026",
+          summary:
+            "Building production LLM applications: OpenAI APIs, prompt engineering, embeddings and RAG, LangChain agents, MCP, and LLMOps.",
+          highlights: [
+            "Built RAG pipelines end-to-end — chunking, embeddings, Pinecone indexing, and grounded responses.",
+            "Composed multi-step LLM apps with LangChain agents and MCP tooling, applying LLMOps practices for evaluation, cost, and safe deployment.",
+          ],
+        },
+        {
+          slug: "cisco-intro-cybersecurity",
+          name: "Introduction to Cybersecurity",
+          issuer: "Cisco Networking Academy",
+          type: "Course",
+          date: "February 2024",
+          summary:
+            "Foundations of the modern threat landscape: attack vectors, network defence, data protection, and security best practices.",
+          highlights: [],
+        },
+        {
+          slug: "cisco-it-essentials",
+          name: "IT Essentials: PC Hardware and Software",
+          issuer: "Cisco Networking Academy",
+          type: "Course",
+          date: "December 2022",
+          summary:
+            "Hands-on hardware, operating system, and networking fundamentals, with a structured approach to diagnosing and resolving faults.",
+          highlights: [],
+        },
+      ],
+    },
     contact: {
       title: "Contact",
       tagline: "I am open to discuss interesting internships, full/part-time positions, or system design consulting.",
@@ -138,6 +183,7 @@ export const translations = {
       { href: "#work", label: "Projets" },
       { href: "#about", label: "À propos" },
       { href: "#skills", label: "Compétences" },
+      { href: "#certifications", label: "Certifications" },
       { href: "#contact", label: "Contact" },
     ],
     hero: {
@@ -247,6 +293,50 @@ export const translations = {
         automation: "Automatisation & DevOps",
         databases_cloud: "Bases de données & Cloud",
       },
+    },
+    certifications: {
+      title: "Certifications",
+      description: "Titres qui appuient le travail d'ingénierie présenté ci-dessus.",
+      certificateLabel: "Voir le certificat",
+      coursesLabel: "cours",
+      projectsLabel: "projets",
+      hoursLabel: "heures",
+      coveredLabel: "Compétences couvertes",
+      items: [
+        {
+          slug: "datacamp-associate-ai-engineer-for-developers",
+          name: "Associate AI Engineer for Developers",
+          issuer: "DataCamp",
+          type: "Parcours de carrière",
+          date: "Août 2026",
+          summary:
+            "Développement d'applications LLM en production : API OpenAI, prompt engineering, embeddings et RAG, agents LangChain, MCP et LLMOps.",
+          highlights: [
+            "Pipelines RAG de bout en bout — découpage, embeddings, indexation Pinecone et réponses ancrées dans le contexte.",
+            "Applications LLM multi-étapes avec agents LangChain et outils MCP, avec pratiques LLMOps pour l'évaluation, les coûts et le déploiement sécurisé.",
+          ],
+        },
+        {
+          slug: "cisco-intro-cybersecurity",
+          name: "Introduction to Cybersecurity",
+          issuer: "Cisco Networking Academy",
+          type: "Cours",
+          date: "Février 2024",
+          summary:
+            "Fondamentaux du paysage des menaces : vecteurs d'attaque, défense réseau, protection des données et bonnes pratiques de sécurité.",
+          highlights: [],
+        },
+        {
+          slug: "cisco-it-essentials",
+          name: "IT Essentials: PC Hardware and Software",
+          issuer: "Cisco Networking Academy",
+          type: "Cours",
+          date: "Décembre 2022",
+          summary:
+            "Fondamentaux matériels, systèmes d'exploitation et réseaux, avec une approche structurée du diagnostic et de la résolution de pannes.",
+          highlights: [],
+        },
+      ],
     },
     contact: {
       title: "Contact",

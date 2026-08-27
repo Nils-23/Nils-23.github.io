@@ -119,6 +119,59 @@ export const projects = [
     },
 ];
 
+export const certifications = [
+    {
+        slug: "datacamp-associate-ai-engineer-for-developers",
+        name: "Associate AI Engineer for Developers",
+        issuer: "DataCamp",
+        type: "Career Track",
+        date: "August 2026",
+        credentialUrl:
+            "https://www.datacamp.com/completed/statement-of-accomplishment/track/ef0873b329220302174facc6e123dd5a2f90d687",
+        certificateUrl: "/Certificates/datacamp-associate-ai-engineer.pdf",
+        stats: { courses: 10, projects: 2, hours: 29 },
+        skills: [
+            "OpenAI API",
+            "Prompt Engineering",
+            "Embeddings & RAG",
+            "LangChain",
+            "Pinecone",
+            "Hugging Face",
+            "MCP",
+            "LLMOps",
+        ],
+    },
+    {
+        slug: "cisco-intro-cybersecurity",
+        name: "Introduction to Cybersecurity",
+        issuer: "Cisco Networking Academy",
+        type: "Course",
+        date: "February 2024",
+        certificateUrl: "/Certificates/cisco-intro-cybersecurity.pdf",
+        skills: [
+            "Threat Landscape",
+            "Network Security",
+            "Attack Vectors",
+            "Data Protection",
+            "Security Best Practices",
+        ],
+    },
+    {
+        slug: "cisco-it-essentials",
+        name: "IT Essentials: PC Hardware and Software",
+        issuer: "Cisco Networking Academy",
+        type: "Course",
+        date: "December 2022",
+        certificateUrl: "/Certificates/cisco-it-essentials.pdf",
+        skills: [
+            "Hardware Fundamentals",
+            "Operating Systems",
+            "Networking Basics",
+            "Troubleshooting",
+        ],
+    },
+];
+
 export const skills = {
     languages: ["TypeScript", "Python", "SQL", "HTML/CSS"],
     frameworks: ["React", "Next.js", "Node.js", "FastAPI", "React Native"],
@@ -127,7 +180,13 @@ export const skills = {
         "OpenAI API",
         "Anthropic API",
         "LangChain",
+        "RAG",
+        "Embeddings",
+        "Pinecone",
         "Vector Databases",
+        "Model Context Protocol (MCP)",
+        "Prompt Engineering",
+        "LLMOps",
         "AI-inclusive Development",
     ],
     automation: ["n8n", "Docker", "Git", "CI/CD"],

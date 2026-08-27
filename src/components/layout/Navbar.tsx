@@ -16,7 +16,7 @@ export function Navbar() {
     const links = t.nav;
 
     useEffect(() => {
-        const sections = ["hero", "work", "about", "skills", "contact"];
+        const sections = ["hero", "work", "about", "skills", "certifications", "contact"];
         
         const handleScroll = () => {
             const scrollPosition = window.scrollY + 200; // Offset for navbar height
