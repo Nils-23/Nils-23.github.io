@@ -39,22 +39,6 @@ export const projects = [
         },
     },
     {
-        slug: "cmrs-mining-cooperative",
-        title: "Investor-Facing Mining Cooperative Website",
-        description: "Professional, credibility-driven website for COMRS.",
-        status: "Live",
-        tech: ["React", "Next.js", "Tailwind CSS"],
-        liveUrl: "https://www.risingstarminerals.com/",
-        sourceUrl: "https://github.com/Nils-23/CMRS",
-        image: "/images/projects/cmrs.png", // Optional screenshot placeholder
-        details: {
-            problem: "CMRS needed a digital presence that communicated trust, scale, and professionalism to international investors.",
-            approach: "Built a high-performance, accessible site with clear messaging focused on business value and technical execution.",
-            outcome: "Established a strong digital footprint that serves as a key asset in investor relations.",
-            learnings: "For B2B/Investor sites, clarity and performance outweigh flashy design.",
-        },
-    },
-    {
         slug: "studentbite",
         title: "StudentBite",
         description: "Student budget & meal planning system generating 7-day optimized plans with regional pricing and food cash ledger tracking.",
@@ -69,6 +53,21 @@ export const projects = [
             approach: "Built a framework-free SPA using vanilla JS and Cloud Firestore with budget-tiered meal planning, live price syncing via Open Price Engine API, auto-aggregated grocery lists, and an event-based food cash ledger with overdraft forecasting.",
             outcome: "Delivered a complete, responsive application with interactive demo accounts, DRI-based nutrition analytics, and printable weekly plans.",
             learnings: "Building pure modular JS applications without frameworks emphasizes clean state orchestration, efficient DOM manipulation, and strict security rule design in Cloud Firestore.",
+        },
+    },
+    {
+        slug: "cmrs-mining-cooperative",
+        title: "Investor-Facing Mining Cooperative Website",
+        description: "Professional, credibility-driven website for COMRS.",
+        status: "Completed",
+        tech: ["React", "Next.js", "Tailwind CSS"],
+        sourceUrl: "https://github.com/Nils-23/CMRS",
+        image: "/images/projects/cmrs.png", // Optional screenshot placeholder
+        details: {
+            problem: "CMRS needed a digital presence that communicated trust, scale, and professionalism to international investors.",
+            approach: "Built a high-performance, accessible site with clear messaging focused on business value and technical execution.",
+            outcome: "Established a strong digital footprint that serves as a key asset in investor relations.",
+            learnings: "For B2B/Investor sites, clarity and performance outweigh flashy design.",
         },
     },
     {
