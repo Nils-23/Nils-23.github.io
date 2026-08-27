@@ -28,8 +28,6 @@ export function Certifications() {
                     {t.certifications.items.map((item, index) => {
                         const meta = certifications.find((c) => c.slug === item.slug);
                         const stats = meta && "stats" in meta ? meta.stats : undefined;
-                        const credentialUrl =
-                            meta && "credentialUrl" in meta ? meta.credentialUrl : undefined;
 
                         return (
                             <motion.article
@@ -67,9 +65,9 @@ export function Certifications() {
                                         </p>
                                     </div>
 
-                                    {(credentialUrl || meta?.certificateUrl) && (
+                                    {meta?.certificateUrl && (
                                         <a
-                                            href={credentialUrl ?? meta?.certificateUrl}
+                                            href={meta.certificateUrl}
                                             target="_blank"
                                             rel="noopener noreferrer"
                                             className="inline-flex shrink-0 items-center gap-2 self-start whitespace-nowrap rounded-lg border border-border bg-card px-4 py-2 text-sm font-medium text-foreground hover:bg-accent hover:text-accent-foreground hover:border-foreground/20 transition-all focus-visible:ring-1 focus-visible:ring-ring"
