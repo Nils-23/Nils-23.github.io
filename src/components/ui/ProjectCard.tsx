@@ -13,7 +13,7 @@ interface Project {
     status: string;
     tech: string[];
     liveUrl?: string;
-    sourceUrl: string;
+    sourceUrl?: string;
     image?: string;
     imageFit?: string;
     details?: {
@@ -37,6 +37,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
         if (status === "Live") return t.work.status.live;
         if (status === "In Progress") return t.work.status.inProgress;
         if (status === "Completed") return t.work.status.completed;
+        if (status === "Pilot") return t.work.status.pilot;
         return status;
     };
 
@@ -56,7 +57,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                     </h3>
                     <span className={cn(
                         "inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-mono border transition-colors shrink-0",
-                        project.status === "In Progress" ? "border-amber-500/20 text-amber-500 bg-amber-500/5" :
+                        project.status === "In Progress" || project.status === "Pilot" ? "border-amber-500/20 text-amber-500 bg-amber-500/5" :
                             project.status === "Live" ? "border-emerald-500/20 text-emerald-500 bg-emerald-500/5" :
                                 "border-border text-muted-foreground bg-muted/20"
                     )}>
@@ -107,6 +108,11 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
 
             {/* Links Section (Live Demo & Source Code) */}
             <div className="flex items-center gap-4 pt-6 mt-auto border-t border-border/50">
+                {!project.liveUrl && !project.sourceUrl && (
+                    <span className="text-xs font-mono text-muted-foreground">
+                        {t.work.card.internalTool}
+                    </span>
+                )}
                 {project.liveUrl && !project.liveUrl.startsWith("[") && (
                     <a
                         href={project.liveUrl}
@@ -119,6 +125,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                     </a>
                 )}
 
+                {project.sourceUrl && (
                 <a
                     href={project.sourceUrl}
                     target="_blank"
@@ -128,6 +135,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                     <Github className="mr-1 h-3.5 w-3.5" />
                     {t.work.card.sourceCode}
                 </a>
+                )}
             </div>
         </motion.div>
     );

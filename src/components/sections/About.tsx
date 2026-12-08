@@ -45,19 +45,6 @@ export function About() {
                             ))}
                         </div>
 
-                        {/* Bio Placeholder as requested */}
-                        <motion.div
-                            initial={{ opacity: 0, y: 15 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, margin: "-100px" }}
-                            transition={{ duration: 0.5, delay: t.about.philosophy.length * 0.1 }}
-                            className="rounded-lg border border-dashed border-border p-6 bg-card/30"
-                        >
-                            <h3 className="text-sm font-medium text-foreground mb-2">{t.about.lookingAheadTitle}</h3>
-                            <p className="text-sm text-muted-foreground">
-                                {t.about.lookingAheadText}
-                            </p>
-                        </motion.div>
                     </div>
 
                     {/* Aesthetic Portrait Section */}

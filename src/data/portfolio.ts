@@ -12,11 +12,10 @@ export const profile = {
 };
 
 export const about = {
-    intro: "I approach software with a builder's mindset, focusing on systems, clarity, and long-term solutions.",
+    intro: "I'm a software engineer and a final-year Software Engineering student at USIU-Africa in Nairobi.",
     philosophy: [
-        "I believe in building systems that last. My work isn't just about writing code; it's about understanding the problem space deeply and designing solutions that are robust and scalable.",
-        "Experience across automation, machine learning, and product engineering has taught me that the best solutions often come from the intersection of disciplines. I enjoy the challenge of learning new domains and shipping value.",
-        "I value a calm, disciplined approach to engineering. No hype, just consistent, high-quality execution.",
+        "I build web and mobile apps and automate manual work, most recently reporting and attendance systems for OGEFREM's office in Walvis Bay.",
+        "I speak French (native), English (fluent) and Swahili (fluent).",
     ],
 };
 
@@ -24,7 +23,7 @@ export const projects = [
     {
         slug: "eventas-nairobi",
         title: "Eventas",
-        description: "Location-based nightlife and event discovery platform with real-time social heatmaps.",
+        description: "A mobile app for finding nightlife and events in Nairobi, with a live heatmap showing where the crowds are right now.",
         status: "Live",
         tech: ["React Native", "Expo", "TypeScript", "Firebase", "Google Maps API"],
         liveUrl: "https://www.eventas.live/",
@@ -41,7 +40,7 @@ export const projects = [
     {
         slug: "studentbite",
         title: "StudentBite",
-        description: "Student budget & meal planning system generating 7-day optimized plans with regional pricing and food cash ledger tracking.",
+        description: "Helps university students eat well on a tight budget by building a 7-day meal plan from local food prices and tracking how much food money is left.",
         status: "Live",
         tech: ["JavaScript (ES Modules)", "Cloud Firestore", "HTML5", "CSS3", "Open Price Engine API"],
         liveUrl: "https://akonkwalwambwanils.me/StudentBite/",
@@ -56,9 +55,35 @@ export const projects = [
         },
     },
     {
+        slug: "ogefrem-report-automation",
+        title: "Monthly Report Automation",
+        description: "Turns the OGEFREM Walvis Bay office's Google Sheets data into finished monthly reports in Google Docs, replacing manual compilation; already adapted to the office's new report format.",
+        status: "Completed",
+        tech: ["Google Apps Script", "Google Sheets", "Google Docs"],
+        details: {
+            problem: "Monthly reports at the Walvis Bay office were compiled by hand.",
+            approach: "Built an Apps Script automation on top of Google Sheets that generates each monthly report as a Google Doc, then reworked it when the office moved to a new monthly report format.",
+            outcome: "Replaced manual compilation of the monthly reports.",
+            learnings: "Report formats change, so reporting automation has to be easy to adapt.",
+        },
+    },
+    {
+        slug: "ogefrem-attendance-system",
+        title: "Staff Attendance System",
+        description: "Lets OGEFREM Walvis Bay staff check in only from the office, requires proof for every absence, marks missing check-ins as absent, and feeds a locked daily \"Mouvement du Personnel\" report in real time.",
+        status: "Pilot",
+        tech: ["Google Apps Script", "Google Workspace", "Google Drive"],
+        details: {
+            problem: "Staff attendance and the daily \"Mouvement du Personnel\" report were maintained by hand in spreadsheets.",
+            approach: "Designed a system where staff check in daily only from the office location, absences require an uploaded proof stored in Drive, a missing check-in is recorded as an absence, and the daily report is fed in real time and locked against edits.",
+            outcome: "Piloted at the OGEFREM Walvis Bay office.",
+            learnings: "Rules that are enforced by the system (location, proof, lock) are more reliable than rules that depend on people remembering them.",
+        },
+    },
+    {
         slug: "cmrs-mining-cooperative",
         title: "Investor-Facing Mining Cooperative Website",
-        description: "Professional, credibility-driven website for COMRS.",
+        description: "The public website of Rising Star Minerals, a mining cooperative in eastern DRC, presenting its operations, services and materials to investors and partners.",
         status: "Completed",
         tech: ["React", "Next.js", "Tailwind CSS"],
         sourceUrl: "https://github.com/Nils-23/CMRS",
@@ -73,7 +98,7 @@ export const projects = [
     {
         slug: "swahili-conversational-ai",
         title: "Swahili Slang Conversational Bot",
-        description: "Local LLaMA & Distil models focused on language accessibility and performance.",
+        description: "A chatbot that explains and translates Swahili slang for learners and non-native speakers, since standard translation tools can't keep up with how the language is actually spoken.",
         status: "Completed",
         tech: ["PyTorch", "Hugging Face", "FastAPI", "Ollama3"],
         sourceUrl: "https://github.com/Nils-23/SWAHILI_BOT",
@@ -89,7 +114,7 @@ export const projects = [
     {
         slug: "hairstyle-try-on",
         title: "Hairstyle Try-On App",
-        description: "Dataset creation and model improvement for better representation of black men.",
+        description: "A web app that lets Black men preview a haircut on their own photo before going to the barber, built on a dataset curated for Black hair textures.",
         status: "Completed",
         tech: ["Stable Diffusion", "Python", "React Native"],
         sourceUrl: "https://github.com/Nils-23/AI-Powered-Hairstyle-Try-On-Application",
@@ -104,7 +129,7 @@ export const projects = [
     {
         slug: "telegram-loan-system",
         title: "Human-in-the-Loop Telegram Loan System",
-        description: "Workflow-based automation with human decision checkpoints for risk control.",
+        description: "A loan workflow for Campus Kash, a student lending venture, that automates routine steps and sends risky loan decisions to a person for approval on Telegram.",
         status: "In Progress",
         tech: ["n8n", "Telegram API", "Node.js", "Docker"],
         sourceUrl: "https://github.com/Nils-23/CampusCash",
@@ -175,19 +200,8 @@ export const skills = {
     languages: ["TypeScript", "Python", "SQL", "HTML/CSS"],
     frameworks: ["React", "Next.js", "Node.js", "FastAPI", "React Native"],
     ml_data: ["PyTorch", "Hugging Face", "LLMs", "Stable Diffusion"],
-    ai: [
-        "OpenAI API",
-        "Anthropic API",
-        "LangChain",
-        "RAG",
-        "Embeddings",
-        "Pinecone",
-        "Vector Databases",
-        "Model Context Protocol (MCP)",
-        "Prompt Engineering",
-        "LLMOps",
-        "AI-inclusive Development",
-    ],
-    automation: ["n8n", "Docker", "Git", "CI/CD"],
+    ai: ["OpenAI API", "RAG", "LangChain", "Prompt Engineering"],
+    automation: ["n8n", "Google Apps Script", "Google Workspace (Sheets, Docs, Drive)", "Workflow Automation", "Docker", "Git", "CI/CD"],
     databases_cloud: ["MongoDB", "Firebase", "AWS (Basic)", "Netlify"],
+    systems: ["Systems Analysis", "Requirements Gathering", "Project Proposals", "Technical Documentation"],
 };
